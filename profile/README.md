@@ -1,7 +1,7 @@
 
 ## CEDAR Resources
 
-* [CEDAR Website](https://metadatacenter.org/) The main CEDAR project website, with a high-level introduction to the system, its goals, and the people behind it.
+* [CEDAR Website](https://metadatacenter.org/) The main CEDAR project website, with a high-level introduction to the system and its goals.
 
 * [CEDAR User Guide](https://metadatacenter.readthedocs.io/en/latest/user-overview/) This is the main user guide for the CEDAR system.
 
